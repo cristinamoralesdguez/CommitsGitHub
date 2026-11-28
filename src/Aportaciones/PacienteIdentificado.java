@@ -21,5 +21,15 @@ public class PacienteIdentificado extends Pacientes implements GeneradorCodigo {
 	public String getCodigo() {
 		return codigo;
 	}
+	
+	private String grupo;
+
+	public String getGrupo() {
+	    return grupo;
+	}
+
+	public void setGrupo(String grupo) {
+	    this.grupo = grupo;
+	}
 }
 
